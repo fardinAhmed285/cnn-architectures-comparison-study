@@ -1,0 +1,5 @@
+{
+  "learning_rate": 0.0003,
+  "dropout": 0.4,
+  "weight_decay": 0.0001
+}
