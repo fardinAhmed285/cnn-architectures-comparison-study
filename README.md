@@ -331,9 +331,6 @@ The complete academic report, including the experimental methodology, architectu
 **Fardin Ahmed**  
 **Eric Fernández Padrós**
 
-Deep Learning — Practical Work 1  
-Master's in Artificial Intelligence
-
 ---
 
 <p align="center">
